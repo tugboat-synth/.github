@@ -9,7 +9,8 @@ Free, open source firmware that turns a small synthesizer into a better one. It 
 | | |
 | --- | --- |
 | [tugboat-fm1](https://github.com/tugboat-synth/tugboat-fm1) | The firmware, its web editor and installer. In beta. |
-| [m-bootloader](https://github.com/tugboat-synth/m-bootloader) | A bootloader that checks the firmware and can reinstall it over USB. A fork of [jvitkauskas/m-bootloader](https://github.com/jvitkauskas/m-bootloader). Not yet run on an FM-1: don't install it. |
+| [tugboat-bootloader](https://github.com/tugboat-synth/tugboat-bootloader) | A bootloader that checks the firmware and can reinstall it over USB. A fork of [jvitkauskas/m-bootloader](https://github.com/jvitkauskas/m-bootloader). Not yet run on an FM-1: don't install it. |
+| [pi32v2-llc](https://github.com/tugboat-synth/pi32v2-llc) | An LLVM back end and instruction tables for the FM-1's processor, worked out from the outside. |
 
 Alpha software, at your own risk. Not affiliated with M-VAVE. Found a problem?
 [Report it](https://github.com/tugboat-synth/tugboat-fm1/issues).

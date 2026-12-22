@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tugboat-synth.github.io/tugboat-fm1/"><img src="logo.svg" alt="Tugboat" width="420"></a></p>
+<p align="center"><a href="https://tugboat-synth.github.io/tugboat-fm1/"><img src="banner.svg" alt="Tugboat synth project" width="640"></a></p>
 
 Free, open source firmware that turns a small synthesizer into a better one. It starts with the M-VAVE FM-1.
 
@@ -6,11 +6,11 @@ Free, open source firmware that turns a small synthesizer into a better one. It 
 **[Play it in your browser](https://tugboat-synth.github.io/tugboat-fm1/webapp/editor/?mock=1#fm1)** ·
 **[Install](https://tugboat-synth.github.io/tugboat-fm1/webapp/editor/#install)**
 
-| | |
-| --- | --- |
-| [tugboat-fm1](https://github.com/tugboat-synth/tugboat-fm1) | The firmware, its web editor and installer. In beta. |
-| [tugboat-bootloader](https://github.com/tugboat-synth/tugboat-bootloader) | A bootloader that checks the firmware and can reinstall it over USB. A fork of [jvitkauskas/m-bootloader](https://github.com/jvitkauskas/m-bootloader). Not yet run on an FM-1: don't install it. |
-| [pi32v2-llc](https://github.com/tugboat-synth/pi32v2-llc) | An LLVM back end and instruction tables for the FM-1's processor, worked out from the outside. |
+| | | |
+| --- | --- | --- |
+| <img src="tugboat-fm1.svg" alt="" width="56"> | [tugboat-fm1](https://github.com/tugboat-synth/tugboat-fm1) | The firmware, its web editor and installer. In beta. |
+| <img src="tugboat-bootloader.svg" alt="" width="56"> | [tugboat-bootloader](https://github.com/tugboat-synth/tugboat-bootloader) | A bootloader that checks the firmware and can reinstall it over USB. A fork of [jvitkauskas/m-bootloader](https://github.com/jvitkauskas/m-bootloader). Not yet run on an FM-1: don't install it. |
+| <img src="pi32v2-llc.svg" alt="" width="56"> | [pi32v2-llc](https://github.com/tugboat-synth/pi32v2-llc) | An LLVM back end and instruction tables for the FM-1's processor, worked out from the outside. |
 
 Alpha software, at your own risk. Not affiliated with M-VAVE. Found a problem?
 [Report it](https://github.com/tugboat-synth/tugboat-fm1/issues).
